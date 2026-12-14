@@ -1,6 +1,7 @@
 # Design explanation
 
 **Why is this topic personal or humorous to you?**
+T
 
 **What does each class represent and why does the primary class contain an object of the second class?**
 

@@ -39,7 +39,6 @@ this.Magic = 0;
 this.Intact = true;
 this.charItem = charItem;
 characterCount++;
-
 }
 
 

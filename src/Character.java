@@ -1,7 +1,14 @@
 public class Character {
-private String name;
-private int age;
-
+private String Name;
+private String Class;
+private int Age;
+private int Level;
+private int Strength;
+private double Attack;
+private double Defense;
+private int Magic;
+private boolean Intact;
+private int characterCount;
 
 
 }

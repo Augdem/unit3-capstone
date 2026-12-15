@@ -1,5 +1,14 @@
 public class CharacterItem {
-private int e = 2;
+private String Name;
+private String Class
+private int Age;
+private int Level;
+private int Strength;
+private double Attack;
+private double Defense;
+private int Magic;
+private boolean Intact;
+private int characterCount;
 }
 
 

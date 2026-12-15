@@ -27,9 +27,9 @@ characterCount++;
 
 }
 
-public Character(String Name, CharacterItem charItem) {
+public Character(String Name, String Class, CharacterItem charItem) {
 this.Name = Name;
-this.Class = "Classless";
+this.Class = Class;
 this.Age = 21;
 this.Level = 1;
 this.Strength = 20;

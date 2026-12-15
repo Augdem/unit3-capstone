@@ -11,6 +11,21 @@ private boolean Intact;
 private int characterCount;
 
 
+public CharacterItem() {
+this.Name =  "Dream Maker";
+this.Class = "Sword";
+this.Age = 10;
+this.Level = 5;
+this.Strength = 20;
+this.Attack = 9.4;
+this.Defense = 1.5;
+this.Magic = 0;
+this.Intact = true;
+
+
+}
+
+
 }
 
 

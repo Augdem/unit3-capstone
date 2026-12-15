@@ -24,7 +24,6 @@ this.Magic = 0;
 this.Intact = true;
 this.charItem = null;
 characterCount++;
-
 }
 
 public Character(String Name, String Class, CharacterItem charItem) {
@@ -41,8 +40,6 @@ this.charItem = charItem;
 characterCount++;
 }
 
-
-
 public Character(String Name, String Class, int Age, int Level, double Strength,  double Attack, double Defense, int Magic, boolean Intact, CharacterItem charItem) 
 {
 this.Name = Name;
@@ -56,10 +53,25 @@ this.Magic = Magic;
 this.Intact = Intact;
 this.charItem = charItem;
 characterCount++;
-
 }
 
+public String getName() {
+return Name;
+}
+public void setName(String newName) {
+this.Name = newName;
+}
 
+public double getStrength() {
+return Strength;
+}
+public void setStrength(double newStrength) {
+this.Strength = newStrength;
+}
+
+public void healChar() {
+this.Strength += this.Magic;
+}
 
 
 }

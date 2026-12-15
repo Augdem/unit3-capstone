@@ -21,9 +21,8 @@ this.Attack = 9.4;
 this.Defense = 1.5;
 this.Magic = 0;
 this.Intact = true;
-
-
 }
+
 
 
 }

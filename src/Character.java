@@ -69,11 +69,6 @@ public void setStrength(double newStrength) {
 this.Strength = newStrength;
 }
 
-public void healChar() {
-this.Strength += this.Magic;
-}
-
-
 }
 
 

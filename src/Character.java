@@ -27,6 +27,23 @@ characterCount++;
 
 }
 
+public Character(String Name, CharacterItem charItem) {
+this.Name = Name;
+this.Class = "Classless";
+this.Age = 21;
+this.Level = 1;
+this.Strength = 20;
+this.Attack = 2.1;
+this.Defense = 2.1;
+this.Magic = 0;
+this.Intact = true;
+this.charItem = charItem;
+characterCount++;
+
+}
+
+
+
 public Character(String Name, String Class, int Age, int Level, double Strength,  double Attack, double Defense, int Magic, boolean Intact, CharacterItem charItem) 
 {
 this.Name = Name;

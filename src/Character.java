@@ -16,15 +16,33 @@ public Character() {
 this.Name =  "Nameless";
 this.Class = "Classless";
 this.Age = 21;
-this.level = 1;
-this.Strength = 1;
-this.Attack = 0.5;
-this.Defense = 0.1;
+this.Level = 1;
+this.Strength = 20;
+this.Attack = 2.1;
+this.Defense = 2.1;
 this.Magic = 0;
 this.Intact = true;
 this.charItem = null;
+characterCount++;
 
 }
+
+public Character(String Name, String Class, int Age, int Level, double Strength,  double Attack, double Defense, int Magic, boolean Intact, CharacterItem charItem) 
+{
+this.Name = Name;
+this.Class = Class;
+this.Age = Age;
+this.Level = Level;
+this.Strength = Strength;
+this.Attack = Attack;
+this.Defense = Defense;
+this.Magic = Magic;
+this.Intact = Intact;
+this.charItem = charItem;
+characterCount++;
+
+}
+
 
 
 

@@ -24,6 +24,13 @@ this.Intact = true;
 }
 
 
+public String toString() {
+return "Item Name: " + this.Name + " | Item Class: " + this.Class + " | Item Age: " + this.Age
++ " | Item Level: " + this.Level + " | Item Strength: " + this.Strength + " | Item Attack " + this.Attack
++ " | item Defense: " + this.Defense + " | Item Magic " + this.Magic + " | Intact: " + this.Intact;
+
+}
+
 
 }
 

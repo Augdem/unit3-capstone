@@ -62,17 +62,27 @@ public void setName(String newName) {
 this.Name = newName;
 }
 
+public String getCLASS() {
+return Class;
+}
+public void setClass(String newClass) {
+this.Class = newClass;
+}
+
+public int getAge() {
+return Level;
+}
+public void setAge(int newAge) {
+this.Age = newAge;
+}
+
+
 public int getLevel() {
 return Level;
 }
 public void setLevel(int newLevel) {
 this.Level = newLevel;
 }
-public void upLevel(int newLevel) {
-this.Level++;
-}
-
-
 
 public double getStrength() {
 return Strength;
@@ -80,10 +90,40 @@ return Strength;
 public void setStrength(double newStrength) {
 this.Strength = newStrength;
 }
+
+public double getAttack() {
+return Attack;
+}
+public void setAttack(double newAttack) {
+this.Attack = newAttack;
+}
+
+public double getDefense() {
+return Defense;
+}
+public void setDefense(double newDefense) {
+this.Defense = newDefense;
+}
+
+public int getMagic() {
+return Magic;
+}
+public void setMagic(int newMagic) {
+this.Magic = newMagic;
+}
+
+public boolean getIntact() {
+return Intact;
+}
+public void setIntact(boolean newIntact) {
+this.Intact = newIntact;
+}
+
+
 public String toString() {
-return "Character Name: " + this.Name + " | Character Class: " + this.Class + " | Character Age: " + this.Age
-+ " | Character Level: " + this.Level + " | Character Strength: " + this.Strength + " | Character Attack " + this.Attack
-+ " | Character Defense: " + this.Defense + " | Character Magic " + this.Magic + " | Intact: " + this.Intact + 
+return "Character Name: " + Name + " | Character Class: " + Class + " | Character Age: " + Age
++ " | Character Level: " + Level + " | Character Strength: " + Strength + " | Character Attack " + Attack
++ " | Character Defense: " + Defense + " | Character Magic " + Magic + " | Intact: " + Intact + 
 " | Character Item: " + charItem;
 
 }

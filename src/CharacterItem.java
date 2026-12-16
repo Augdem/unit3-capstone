@@ -25,9 +25,9 @@ this.Intact = true;
 
 
 public String toString() {
-return "Item Name: " + this.Name + " | Item Class: " + this.Class + " | Item Age: " + this.Age
-+ " | Item Level: " + this.Level + " | Item Strength: " + this.Strength + " | Item Attack " + this.Attack
-+ " | item Defense: " + this.Defense + " | Item Magic " + this.Magic + " | Intact: " + this.Intact;
+return "Item Name: " + Name + " | Item Class: " + Class + " | Item Age: " + Age
++ " | Item Level: " + Level + " | Item Strength: " + Strength + " | Item Attack " + Attack
++ " | item Defense: " + Defense + " | Item Magic " + Magic + " | Intact: " + Intact;
 
 }
 

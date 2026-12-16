@@ -40,7 +40,7 @@ this.charItem = charItem;
 characterCount++;
 }
 
-public Character(String Name, String Class, int Age, int Level, double Strength,  double Attack, double Defense, int Magic, boolean Intact, CharacterItem charItem) 
+public Character(String Name, String Class, int Age, int Level, double Strength, double Attack, double Defense, int Magic, boolean Intact, CharacterItem charItem) 
 {
 this.Name = Name;
 this.Class = Class;

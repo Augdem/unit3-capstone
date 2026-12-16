@@ -9,7 +9,7 @@ private double Defense;
 private int Magic;
 private boolean Intact;
 private CharacterItem charItem;
-private int characterCount;
+private static int characterCount;
 
 
 public Character() {

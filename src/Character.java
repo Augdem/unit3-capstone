@@ -82,7 +82,7 @@ this.Strength = newStrength;
 }
 public String toString() {
 return "Character Name: " + this.Name + " | Character Class: " + this.Class + " | Character Age: " + this.Age
-+ " | Character Level: " + this.Level + " | Character Strength" ;
++ " | Character Level: " + this.Level + " | Character Strength: " ;
 
 }
 

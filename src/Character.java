@@ -62,13 +62,32 @@ public void setName(String newName) {
 this.Name = newName;
 }
 
+public int getLevel() {
+return Level;
+}
+public void setLevel(int newLevel) {
+this.Level = newLevel;
+}
+public void upLevel(int newLevel) {
+this.Level++;
+}
+
+
+
 public double getStrength() {
 return Strength;
 }
 public void setStrength(double newStrength) {
 this.Strength = newStrength;
 }
+public String toString() {
+return "Character Name: " + this.Name + " | Character Class: " + this.Class + " | Character Age: " + this.Age
++ " | Character Level: " + this.Level + " | Character Strength" ;
 
 }
+
+}
+
+
 
 

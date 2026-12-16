@@ -8,7 +8,7 @@ private double Attack;
 private double Defense;
 private int Magic;
 private boolean Intact;
-private int characterCount;
+private static int characterCount;
 
 
 public CharacterItem() {

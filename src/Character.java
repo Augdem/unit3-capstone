@@ -138,8 +138,7 @@ characterCount = newCharacterCount;
 public String toString() {
 return "Character Name: " + Name + " | Character Type: " + Type + " | Character Age: " + Age + "\n" + 
 "Character Level: " + Level + " | Character Strength: " + Strength + " | Character Attack " + Attack + "\n" + 
-"Character Defense: " + Defense + " | Character Magic " + Magic + " | Intact: " + Intact + "\n" + 
-"Character Item: " + charItem;
+"Character Defense: " + Defense + " | Character Magic " + Magic + " | Intact: " + Intact + "\n" + charItem;
 
 }
 

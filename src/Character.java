@@ -62,7 +62,7 @@ public void setName(String newName) {
 this.Name = newName;
 }
 
-public String getCLASS() {
+public String getClas() {
 return Class;
 }
 public void setClass(String newClass) {
@@ -75,7 +75,6 @@ return Level;
 public void setAge(int newAge) {
 this.Age = newAge;
 }
-
 
 public int getLevel() {
 return Level;
@@ -117,6 +116,14 @@ return Intact;
 }
 public void setIntact(boolean newIntact) {
 this.Intact = newIntact;
+}
+
+public static int setCharacterCount() { 
+return characterCount;
+}
+
+public static void setCharacterCount(int newCharacterCount) { 
+characterCount = newCharacterCount;
 }
 
 

@@ -23,6 +23,30 @@ this.Magic = 0;
 this.Intact = true;
 }
 
+public CharacterItem(String Name, String Type) {
+this.Name = Name;
+this.Type = Type;
+this.Age = 10;
+this.Level = 5;
+this.Strength = 20;
+this.Attack = 9.4;
+this.Defense = 1.5;
+this.Magic = 0;
+this.Intact = true;
+}
+
+public CharacterItem(String Name, String Type, int Age, int Level, double Strength, double Attack, double Defense, int Magic, boolean Intact) {
+this.Name = Name;
+this.Type = Type;
+this.Age = Age;
+this.Level = Level;
+this.Strength = Strength;
+this.Attack = Attack;
+this.Defense = Defense;
+this.Magic = Magic;
+this.Intact = Intact;
+}
+
 
 public String toString() {
 return "Item Name: " + Name + " | Item Type: " + Type + " | Item Age: " + Age

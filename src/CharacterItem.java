@@ -49,8 +49,8 @@ this.Intact = Intact;
 
 
 public String toString() {
-return "/n Item Name: " + Name + " | Item Type: " + Type + " | Item Age: " + Age + "/n"
-+ "Item Level: " + Level + " | Item Strength: " + Strength + " | Item Attack " + Attack + "/n"
+return "\n" + "Item Name: " + Name + " | Item Type: " + Type + " | Item Age: " + Age  + "\n"
++ "Item Level: " + Level + " | Item Strength: " + Strength + " | Item Attack " + Attack + "\n"
 + "Item Defense: " + Defense + " | Item Magic " + Magic + " | Intact: " + Intact;
 
 }

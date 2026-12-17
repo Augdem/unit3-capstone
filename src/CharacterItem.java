@@ -1,6 +1,6 @@
 public class CharacterItem {
 private String Name;
-private String Class;
+private String Type;
 private int Age;
 private int Level;
 private double Strength;
@@ -13,7 +13,7 @@ private static int characterCount;
 
 public CharacterItem() {
 this.Name =  "Dream Maker";
-this.Class = "Sword";
+this.Type = "Sword";
 this.Age = 10;
 this.Level = 5;
 this.Strength = 20;
@@ -25,7 +25,7 @@ this.Intact = true;
 
 
 public String toString() {
-return "Item Name: " + Name + " | Item Class: " + Class + " | Item Age: " + Age
+return "Item Name: " + Name + " | Item Type: " + Type + " | Item Age: " + Age
 + " | Item Level: " + Level + " | Item Strength: " + Strength + " | Item Attack " + Attack
 + " | item Defense: " + Defense + " | Item Magic " + Magic + " | Intact: " + Intact;
 

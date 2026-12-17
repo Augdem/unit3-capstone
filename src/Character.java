@@ -1,6 +1,6 @@
 public class Character {
 private String Name;
-private String Class;
+private String Type;
 private int Age;
 private int Level;
 private double Strength;
@@ -14,7 +14,7 @@ private static int characterCount;
 
 public Character() {
 this.Name =  "Nameless";
-this.Class = "Classless";
+this.Type = "Typeless";
 this.Age = 21;
 this.Level = 1;
 this.Strength = 20;
@@ -26,9 +26,9 @@ this.charItem = null;
 characterCount++;
 }
 
-public Character(String Name, String Class, CharacterItem charItem) {
+public Character(String Name, String Type, CharacterItem charItem) {
 this.Name = Name;
-this.Class = Class;
+this.Type = Type;
 this.Age = 21;
 this.Level = 1;
 this.Strength = 20;
@@ -40,10 +40,10 @@ this.charItem = charItem;
 characterCount++;
 }
 
-public Character(String Name, String Class, int Age, int Level, double Strength, double Attack, double Defense, int Magic, boolean Intact, CharacterItem charItem) 
+public Character(String Name, String Type, int Age, int Level, double Strength, double Attack, double Defense, int Magic, boolean Intact, CharacterItem charItem) 
 {
 this.Name = Name;
-this.Class = Class;
+this.Type = Type;
 this.Age = Age;
 this.Level = Level;
 this.Strength = Strength;
@@ -62,11 +62,11 @@ public void setName(String newName) {
 this.Name = newName;
 }
 
-public String getClas() {
-return Class;
+public String getType() {
+return Type;
 }
-public void setClass(String newClass) {
-this.Class = newClass;
+public void setType(String newType) {
+this.Type = newType;
 }
 
 public int getAge() {
@@ -128,7 +128,7 @@ characterCount = newCharacterCount;
 
 
 public String toString() {
-return "Character Name: " + Name + " | Character Class: " + Class + " | Character Age: " + Age
+return "Character Name: " + Name + " | Character Type: " + Type + " | Character Age: " + Age
 + " | Character Level: " + Level + " | Character Strength: " + Strength + " | Character Attack " + Attack
 + " | Character Defense: " + Defense + " | Character Magic " + Magic + " | Intact: " + Intact + 
 " | Character Item: " + charItem;

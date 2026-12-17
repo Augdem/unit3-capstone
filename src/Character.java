@@ -118,10 +118,18 @@ public void setIntact(boolean newIntact) {
 this.Intact = newIntact;
 }
 
-public static int setCharacterCount() { 
-return characterCount;
+
+public CharacterItem getCharItem() {
+return charItem;
+}
+public void setCharItem(CharacterItem newCharItem) {
+charItem = newCharItem;
 }
 
+
+public static int getCharacterCount() { 
+return characterCount;
+}
 public static void setCharacterCount(int newCharacterCount) { 
 characterCount = newCharacterCount;
 }

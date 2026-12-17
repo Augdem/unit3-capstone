@@ -70,7 +70,7 @@ this.Type = newType;
 }
 
 public int getAge() {
-return Level;
+return Age;
 }
 public void setAge(int newAge) {
 this.Age = newAge;

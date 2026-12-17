@@ -26,12 +26,12 @@ this.Intact = true;
 public CharacterItem(String Name, String Type) {
 this.Name = Name;
 this.Type = Type;
-this.Age = 10;
-this.Level = 5;
-this.Strength = 20;
-this.Attack = 9.4;
-this.Defense = 1.5;
-this.Magic = 0;
+this.Age = 5;
+this.Level = 2;
+this.Strength = 10;
+this.Attack = 3.2;
+this.Defense = 0.4;
+this.Magic =1;
 this.Intact = true;
 }
 
